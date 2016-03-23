@@ -6,6 +6,6 @@ Welcome to the hello-world wiki!
 
 >before your paragraph
 
--a
--b
--c
+-    a
+-    b
+-    c
